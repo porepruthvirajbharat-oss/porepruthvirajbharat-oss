@@ -1,4 +1,4 @@
-**👋 Hello, I'm Prithviraj Pore**
+**👋 Hello, I'm Pruthviraj Pore**
 
 🛡️ Cybersecurity | 💻 Technology | ☁️ Cloud | 📊 Data & Finance
 Cybersecurity & IT Professional | Technology Enthusiast | Lifelong Learner
